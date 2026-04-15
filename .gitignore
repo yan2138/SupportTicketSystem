@@ -1,0 +1,13 @@
+.vs/
+*.sln
+*.user
+*.suo
+
+.env
+.env.*
+
+__pycache__/
+*.py[cod]
+*$py.class
+
+*.log
